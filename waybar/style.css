@@ -1,0 +1,158 @@
+* {
+    border:        none;
+    border-radius: 0;
+    font-family:   "JetBrainsMono Nerd Font", "FontAwesome 6 Free";
+    font-size:     14px;
+    box-shadow:    none;
+    text-shadow:   none;
+    transition-duration: 0s;
+}
+
+window#waybar {
+    color: rgba(234, 226, 183, 1);
+    background: transparent;
+}
+
+#niri-window {
+    padding: 0 10px 0 5px;
+    color: rgba(254, 0, 0, 1);
+}
+
+#workspaces {
+    margin: 0px;
+}
+
+#custom-scratchpad {
+    margin: 0px;
+    padding: 0 5px;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    color: rgba(234, 226, 183, 0.6);
+}
+
+#workspaces button.focused {
+    color: rgba(234, 226, 183, 1);
+}
+
+#workspaces button.visible {
+    color: rgba(234, 226, 183, 1);
+}
+
+#workspaces button.urgent {
+    color: rgba(33, 164, 223, 1);
+}
+
+/* The actual bar container */
+.modules-left, .modules-center, .modules-right {
+    background: #282a36; /* Your theme background */
+    margin-top: 10px;    /* Floating gap from top */
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 2px 10px;
+    border-radius: 20px; /* Rounded pill shape */
+    border: 2px solid #44475a;
+}
+
+/* Add nice hover effects */
+#workspaces button:hover {
+    background: #44475a;
+    color: #bd93f9;
+    box-shadow: inherit;
+    text-shadow: inherit;
+    border-radius: 15px;
+}
+
+#custom-window_list {
+    background: transparent; /* Dark background */
+    padding: 2px 15px;         /* Space around the numbers */
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 20px;       /* Fully rounded corners */
+    font-family: "JetBrainsMono Nerd Font"; 
+    font-size: 16px;
+}
+
+#mode, 
+#battery, 
+#cpu, 
+#memory,  
+#bluetooth,
+#pulseaudio, 
+#idle_inhibitor, 
+#temperature,
+#custom-layout {
+    margin: 0;
+    padding: 0 10px;
+/*    min-width: 30px;*/
+}
+
+#backlight {
+    margin: 0;
+    padding: 0 20px 0 10px;
+
+  }
+
+#clock {
+    padding: 0 10px;
+    margin: 0;
+}
+
+#network {
+    margin: 0;
+    padding: 0 10px;
+}
+
+#custom-niri-window-count {
+    background: transparent;
+    color: rgba(234, 226, 183, 1);
+    font-weight: bold;
+    margin: 2px;
+}
+
+#battery.warning {
+    background-color: transparent;
+    color: #FFC036;
+    border: 1px solid #FFC036;
+    padding: 0px 10px;
+    border-radius: 10px;
+}
+
+#battery.internal {
+  /*  color: rgba(247, 127, 0, 1); */
+}
+
+#battery.external {
+/*    color: rgba(252, 191, 73, 1); */
+}
+
+#battery.critical {
+    background-color: transparent;
+    color: #f7768e;     
+    border: 1px solid #f7768e;
+    padding: 0px 10px;
+    border-radius: 10px;    
+
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#battery.charging {
+    color: rgba(68, 194, 200, 1);
+}
+
+#bluetooth.disabled {
+    color: rgba(128, 128, 128, 1);
+}
+
+#bluetooth.off {
+    color: rgba(128, 128, 128, 1);
+}
+
+#bluetooth.connected {
+    color: rgba(115, 186, 37, 1);
+}
